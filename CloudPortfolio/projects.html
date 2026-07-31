@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditya Gill - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>gill@portfolio:~$</h1>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="Aditya_Gill.pdf">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-intro">
+    <p class="eyebrow">Projects</p>
+    <h1>Selected Work</h1>
+    <p class="typed-line">A closer look at what I've built.</p>
+  </div>
+
+  <main>
+    <!-- Secure Login System Project Description 
+    <section class="project-card">
+      <h2>Secure Login System</h2>
+      <p>
+        This project is a Python-based secure login and registration system designed
+        with strong authentication practices and administrative functionality.
+        It uses bcrypt hashing for password storage, enforces strong password requirements,
+        and implements progressive account lockout protection to defend against brute-force attacks.
+        <a href="https://github.com/gilladi/secure-login-system">View on GitHub →</a>
+      </p>
+    </section>
+
+     Secure Login System Project Demo 
+    <section class="project-card">
+      <h2>Secure Login — Demo</h2>
+      <div class="secure-login-system-screenshots">
+        <div class="screenshot-block">
+          <img src="images/secure_register.png" alt="Secure Register prompt" class="login-img">
+          <p class="screenshot-caption">
+            The program launches with a default admin account and displays the main menu.
+            In this example, the user selects the registration option, creates a unique
+            username, and provides a strong password that meets security requirements.
+            The system confirms successful registration.
+          </p>
+        </div>
+
+        <div class="screenshot-block">
+          <img src="images/secure_login.png" alt="Successful login attempt" class="login-img">
+          <p class="screenshot-caption">
+            The secure login system verifies the user's credentials. In this example,
+            the registered user logs in with the correct username and password, and the
+            system confirms successful authentication.
+          </p>
+        </div>
+
+        <div class="screenshot-block">
+          <img src="images/secure_admin.png" alt="Successful login" class="login-img">
+          <p class="screenshot-caption">
+            Demonstrates the admin login feature, where the system validates administrator
+            credentials and grants elevated access upon successful authentication.
+          </p>
+        </div>
+
+        <div class="screenshot-block">
+          <img src="images/secure_showlogs.png" alt="Admin login" class="login-img">
+          <p class="screenshot-caption">
+            Showcases the audit logging functionality, where every action—such as user registration,
+            login attempts, and admin activity—is timestamped and stored for accountability
+            and security monitoring.
+          </p>
+        </div>
+
+        <div class="screenshot-block">
+          <img src="images/secure_list.png" alt="Admin list" class="login-img">
+          <p class="screenshot-caption">
+            Highlights the admin's ability to manage accounts directly from the console.
+            Admins can list all registered users, remove accounts by username, and immediately
+            verify changes—ensuring secure and efficient system oversight.
+          </p>
+        </div>
+      </div>
+    </section>
+-->
+
+    <!-- Maze Generator & Solver Project Description -->
+    <section class="project-card">
+      <h2>Maze Generator &amp; Solver</h2>
+      <p>
+        A Java command-line application that generates and solves mazes using a
+        depth-first search (DFS) algorithm. Users can specify maze dimensions,
+        build a maze manually or generate one automatically, and see the
+        algorithm compute the solution path from start to finish.
+      </p>
+      <a href="https://github.com/gilladi/maze-generator">View on GitHub →</a>
+    </section>
+
+    <!-- Maze Generator & Solver Project Demo -->
+    <section class="project-card">
+      <h2>Maze Generator Showcase</h2>
+      <div class="maze-screenshots">
+        <div class="screenshot-block">
+          <img src="images/maze3.png" alt="Maze Generator step 1" class="maze-img">
+            <p class="screenshot-caption">
+              Configure the maze size and choose between manual creation or automatic generation.
+            </p>
+        </div>
+
+        <div class="screenshot-block">
+          <img src="images/maze4.png" alt="Maze Generator step 2" class="maze-img">
+          <p class="screenshot-caption">
+            DFS computes and highlights the path from the maze entrance to the exit.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Steganography Tool Project Description -->
+    <section class="project-card">
+      <h2>Steganography Tool</h2>
+      <p>
+        A Python desktop application that hides and extracts secret messages from PNG
+        images using least significant bit (LSB) steganography. Built with Tkinter,
+        the application provides a graphical interface for securely encoding
+        and decoding hidden text while preserving the image's visual appearance.
+      </p>
+      <a href="https://github.com/gilladi/steganography">View on GitHub →</a>
+    </section>
+
+    <!-- Steganography Tool Project Demo -->
+    <section class="project-card">
+      <h2>Steganography Tool Showcase</h2>
+      <div class="screenshot-grid">
+        <div class="screenshot-block">
+          <img src="images/steg_projeject-setup.png" alt="Steganography Tool Setup" class="steg-img">
+          <p class="screenshot-caption">
+            The main GUI, where users choose to encode or decode a message within a PNG image.
+          </p>
+        </div>
+
+        <div class="screenshot-block">
+          <img src="images/steg_msg.png" alt="Steganography Tool Encoding" class="steg-img">
+          <p class="screenshot-caption">
+            Encoding a secret message into a chosen PNG image.
+          </p>
+        </div>
+
+        <div class="screenshot-block">
+          <img src="images/steg_decoded_msg.png" alt="Steganography Tool Decoded Message" class="steg-img is-compact">
+          <p class="screenshot-caption">
+            The decoded secret message, retrieved from the image and shown in a popup.
+          </p>
+        </div>
+
+        <div class="screenshot-block">
+          <img src="images/steg_comparison.png" alt="Steganography Tool Comparison" class="steg-img">
+          <p class="screenshot-caption">
+            Original vs. encoded image — visually identical despite the hidden data.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <nav class="footer-nav">
+       <a href="mailto:adityagill10@gmail.com">adityagill10@gmail.com</a>
+       <a href="https://www.linkedin.com/in/aditya-gill-2866a2259/?trk=opento_sprofile_goalscard">LinkedIn</a>
+       <a href="https://www.instagram.com/aditya9ill/">Instagram</a>
+      </nav>
+      <p class="copyright">© 2025 Aditya Gill</p>
+    </div>
+  </footer>
+</body>
+</html>
