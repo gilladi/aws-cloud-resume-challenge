@@ -19,7 +19,6 @@ The project uses AWS services to host my personal portfolio/resume website and p
 * Amazon DynamoDB – Stores visitor count data
 * GitHub – Stores the project source code
 * GitHub Actions – Automates deployment workflows
-* Terraform – Defines and manages AWS infrastructure as code
 
 ## [Live Demo](https://portfolio.adityagill.com/)
 
