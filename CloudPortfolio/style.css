@@ -473,7 +473,7 @@ footer .footer-inner {
 }
 
 footer::before {
-  content: "Let's talk";
+  content: "Let's Connect";
   display: block;
   font-family: var(--display);
   font-weight: 800;
